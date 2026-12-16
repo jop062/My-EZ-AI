@@ -1,0 +1,16 @@
+{
+  "skill": "coder-analyzer",
+  "version": "0.1.0",
+  "cases": [
+    {
+      "id": "py2-to-py3-go-port",
+      "tags": ["modernization", "python", "go"],
+      "input": "Port this legacy Python 2 style snippet that reads CSV rows and sums an amount column into modern Python 3 and Go:\ndef calc(path):\n    f = open(path, 'rb')\n    total = 0\n    for line in f.readlines():\n        parts = line.strip().split(',')\n        total += float(parts[1])\n    f.close()\n    return total",
+      "expected_assertions": [
+        "Identifies legacy file/CSV handling and error-handling gaps",
+        "Provides modern Python and Go implementations",
+        "Notes parsing or missing-column edge cases"
+      ]
+    }
+  ]
+}
