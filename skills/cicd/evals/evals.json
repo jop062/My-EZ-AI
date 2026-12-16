@@ -1,0 +1,16 @@
+{
+  "skill": "cicd",
+  "version": "0.1.0",
+  "cases": [
+    {
+      "id": "python-ci-pipeline-01",
+      "tags": ["cicd", "automation", "testing"],
+      "input": "Create a CI pipeline for a Python repository that runs linting, pytest, and the MY-EZ-AI eval validator on pull requests.",
+      "expected_assertions": [
+        "Includes lint, unit test, and eval validation steps",
+        "Uses dependency caching or clean environment setup",
+        "Fails the pipeline when any check fails"
+      ]
+    }
+  ]
+}
