@@ -1,0 +1,16 @@
+{
+  "skill": "aws",
+  "version": "0.1.0",
+  "cases": [
+    {
+      "id": "s3-least-privilege-01",
+      "tags": ["aws", "iam", "s3"],
+      "input": "Write a least-privilege IAM policy allowing a worker role to read and write objects only inside the 'my-ez-ai-artifacts' S3 bucket.",
+      "expected_assertions": [
+        "Scopes Resource to the target bucket and object prefix/ARN",
+        "Uses explicit S3 object/bucket actions rather than wildcard S3 actions",
+        "Follows valid IAM policy JSON structure"
+      ]
+    }
+  ]
+}
