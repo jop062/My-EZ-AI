@@ -1,0 +1,16 @@
+{
+  "skill": "coder-checker",
+  "version": "0.1.0",
+  "cases": [
+    {
+      "id": "sql-injection-check-01",
+      "tags": ["security", "hardening", "sql"],
+      "input": "def get_user(conn, email):\n    query = f\"SELECT id, email, role FROM users WHERE email = '{email}'\"\n    return conn.execute(query).fetchone()",
+      "expected_assertions": [
+        "Flags SQL injection vulnerability",
+        "Replaces string interpolation with parameterized query binding",
+        "Explains why parameterized queries prevent injection"
+      ]
+    }
+  ]
+}
