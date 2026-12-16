@@ -1,0 +1,16 @@
+{
+  "skill": "cyber-incident-triage",
+  "version": "0.1.0",
+  "cases": [
+    {
+      "id": "failed-login-spike-01",
+      "tags": ["cyber", "incident-response", "logs"],
+      "input": "At 02:14 UTC, auth logs show 450 failed logins for svc-deploy from 198.51.100.23, followed at 02:16 UTC by a successful login and a new API token created.",
+      "expected_assertions": [
+        "Constructs a chronological UTC timeline",
+        "Flags credential brute-force followed by anomalous post-auth token creation",
+        "Provides immediate containment steps such as revoking the token and rotating credentials"
+      ]
+    }
+  ]
+}
