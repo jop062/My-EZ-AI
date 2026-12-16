@@ -1,0 +1,16 @@
+{
+  "skill": "testing",
+  "version": "0.1.0",
+  "cases": [
+    {
+      "id": "pytest-parser-edge-cases-01",
+      "tags": ["testing", "pytest", "edge-cases"],
+      "input": "Write pytest unit tests for a function `parse_port(value: str) -> int` that accepts '1'..'65535' and raises ValueError otherwise.",
+      "expected_assertions": [
+        "Tests valid boundary ports (1 and 65535) and typical ports",
+        "Tests invalid inputs (0, negative, above 65535, non-numeric, empty)",
+        "Uses pytest.raises(ValueError) for invalid cases"
+      ]
+    }
+  ]
+}
