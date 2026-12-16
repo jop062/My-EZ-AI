@@ -1,0 +1,16 @@
+{
+  "skill": "data-visualizer",
+  "version": "0.1.0",
+  "cases": [
+    {
+      "id": "monthly-latency-trend-01",
+      "tags": ["visualization", "python", "time-series"],
+      "input": "Create a Python visualization spec to compare p50 and p95 API latency across 6 months.",
+      "expected_assertions": [
+        "Chooses a time-series line/multi-series chart",
+        "Includes runnable plotting code with labeled axes and legend",
+        "Explains how to interpret p50 vs p95 divergence"
+      ]
+    }
+  ]
+}
