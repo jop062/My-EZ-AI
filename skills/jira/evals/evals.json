@@ -1,0 +1,16 @@
+{
+  "skill": "jira",
+  "version": "0.1.0",
+  "cases": [
+    {
+      "id": "jira-story-export-01",
+      "tags": ["jira", "agile", "requirements"],
+      "input": "Convert this note into a Jira story with acceptance criteria and subtasks: Users need to export filtered audit logs as CSV with a 50,000-row cap.",
+      "expected_assertions": [
+        "Produces a structured story with clear title and goal",
+        "Includes testable acceptance criteria covering filters, CSV format, and the 50,000-row limit",
+        "Breaks work down into concrete subtasks"
+      ]
+    }
+  ]
+}
