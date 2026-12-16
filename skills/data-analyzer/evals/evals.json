@@ -1,0 +1,16 @@
+{
+  "skill": "data-analyzer",
+  "version": "0.1.0",
+  "cases": [
+    {
+      "id": "churn-cohort-01",
+      "tags": ["data-analysis", "metrics", "retention"],
+      "input": "Plan A had 1,000 signups and 120 churned in 30 days. Plan B had 400 signups and 24 churned in 30 days. Compare churn and identify what to inspect next.",
+      "expected_assertions": [
+        "Computes 30-day churn rates accurately (12.0% vs 6.0%)",
+        "Notes sample-size and segment context",
+        "Suggests concrete next analytical cuts"
+      ]
+    }
+  ]
+}
