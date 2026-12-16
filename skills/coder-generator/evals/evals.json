@@ -1,0 +1,16 @@
+{
+  "skill": "coder-generator",
+  "version": "0.1.0",
+  "cases": [
+    {
+      "id": "retry-json-fetcher-01",
+      "tags": ["generation", "python", "resilience"],
+      "input": "Create a Python module that fetches a JSON endpoint with timeout, exponential backoff retries on transient errors, and structured return values.",
+      "expected_assertions": [
+        "Implements timeout and exponential backoff retry logic",
+        "Handles HTTP/network/JSON errors cleanly",
+        "Includes a runnable example"
+      ]
+    }
+  ]
+}
