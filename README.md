@@ -1,35 +1,52 @@
-# My-EZ-AI
+# MY-EZ-AI
 
-A modular, skill-driven AI engineering toolkit for **code modernization & security**, **data analytics & schema translation**, and **cloud/DevOps workflows**. Each capability is packaged as a self-contained skill (`SKILL.md`, scripts, reference docs, and evaluations) following a uniform execution convention so AI assistants and human developers can run and extend tasks predictably.
+A modular skill repository for **Code**, **Data**, **Cyber**, and **DevOps/Tooling** workflows.
 
-## Sub-Projects & Skills
+## Structure
+- `SKILL.md` — Top-level skill router and conventions
+- `scripts/run_evals.py` — Validates and executes `skills/*/evals/evals.json` suites
+- `references/` — Shared standards and conventions
+- `assets/` — Shared templates and fixtures
+- `skills/<skill-name>/` — Self-contained skills with `SKILL.md` and `evals/evals.json`
 
-### Code & Security
-- **Code Analyzer (`skills/code-analyzer`)**: Inspects legacy codebases and ports them into modern targets such as Python, Java, Go, or Terraform.
-- **Code Generator (`skills/code-generator`)**: Turns natural-language specifications into structured, modern scripts and modules.
-- **Code Checker (`skills/code-checker`)**: Scans code for vulnerabilities, checks advisories, and recommends hardening improvements.
-- **Cyber Security (`skills/cyber-security`)**: Supports security auditing, secret/history checks, and defensive hardening workflows.
+## Running Evals
+```bash
+python3 scripts/run_evals.py
 
-### Data & Analytics
-- **Data Analyzer (`skills/data-analyzer`)**: Goes beyond basic summary stats to surface subgroup disparities, correlations, anomalies, and key drivers.
-- **Data Translation (`skills/data-translation`)**: Converts raw data structures into Data Flow Diagrams (DFDs), schemas, and SQL definitions.
-- **Data Visualization (`skills/data-visualization`)**: Builds clear insight charts and visual summaries from processed datasets.
 
-### Infrastructure, Delivery & Testing
-- **AWS (`skills/aws`)**, **CI/CD (`skills/cicd`)**, **GitLab (`skills/gitlab`)**, **Jira (`skills/jira`)**, and **Testing (`skills/testing`)**: Modular skills for cloud infrastructure, pipelines, source/issue workflows, and automated verification.
+#### `MY-EZ-AI/SKILL.md`
+```markdown
+---
+name: my-ez-ai
+description: Master skill router for MY-EZ-AI covering code modernization/generation/hardening, data analysis/translation/visualization, cyber threat modeling/vulnerability auditing/incident triage, and AWS, CI/CD, GitLab, Jira, and testing workflows.
+---
 
-## Repository Structure
+# MY-EZ-AI Master Router
 
-```text
-My-EZ-AI/
-├── SKILL.md                  # Root skill metadata and high-level overview of all sub-projects
-├── scripts/                  # Shared helper scripts across skills
-├── references/               # Shared documentation and convention guidelines
-├── assets/                   # Shared templates and static resources
-└── skills/
-    └── <skill-name>/
-        ├── SKILL.md          # Skill-specific instructions and pipeline mapping
-        ├── evals/
-        │   └── evals.json    # Evaluation test cases for the skill
-        ├── references/       # Domain reference notes
-        └── scripts/          # Pipeline scripts for that skill
+Route tasks to the matching sub-skill under `skills/`:
+
+## Code Skills
+- `coder-analyzer`: Audit legacy or technical-debt code and plan or draft ports to modern targets such as Java, Python, Go, or Terraform.
+- `coder-generator`: Turn feature specifications or prompts into clean, idiomatic modern scripts, modules, or starter projects.
+- `coder-checker`: Detect security vulnerabilities, reliability bugs, and anti-patterns, then output hardened code and fixes.
+
+## Data Skills
+- `data-analyzer`: Inspect datasets, compute summary statistics, detect anomalies, and surface domain-relevant insights.
+- `data-translator`: Convert raw data samples, requirements, or schemas into Data Flow Diagrams (DFDs), logical/physical models, and SQL DDL.
+- `data-visualizer`: Design clear insight visualizations and diagram specifications (Mermaid, Matplotlib/Seaborn, Vega-Lite).
+
+## Cyber Skills
+- `cyber-threat-model`: Map assets, entry points, trust boundaries, data flows, and STRIDE/MITRE ATT&CK threats.
+- `cyber-vuln-audit`: Audit dependencies, container/IaC configs, and code diffs for CVEs, secrets, and misconfigurations with patches.
+- `cyber-incident-triage`: Analyze security or pipeline logs, reconstruct incident timelines, and draft containment and recovery steps.
+
+## DevOps & Engineering Tooling Skills
+- `aws`: AWS architecture, IAM least-privilege policies, and IaC conventions.
+- `cicd`: Build, test, lint, and security-gate pipeline definitions and release workflows.
+- `gitlab`: GitLab CI/CD configurations, merge request review checklists, and issue/repository workflows.
+- `jira`: User stories, acceptance criteria, sprint breakdowns, and issue triage templates.
+- `testing`: Unit, integration, and regression test suites, fixtures, and coverage targets.
+
+## Shared Conventions
+- Every skill must include a `SKILL.md` with clear **Purpose**, **Inputs**, **Workflow**, **Output Format**, and **Guardrails**.
+- Every skill should include `evals/evals.json` with deterministic test cases validated by `scripts/run_evals.py`.
