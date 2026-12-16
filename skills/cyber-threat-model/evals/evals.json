@@ -1,0 +1,16 @@
+{
+  "skill": "cyber-threat-model",
+  "version": "0.1.0",
+  "cases": [
+    {
+      "id": "webhook-auth-threat-01",
+      "tags": ["cyber", "threat-modeling", "stride"],
+      "input": "Threat-model a public webhook receiver that validates an HMAC signature and writes events into an internal queue.",
+      "expected_assertions": [
+        "Identifies trust boundary between external caller and internal queue",
+        "Covers spoofing/replay/tampering or denial-of-service threats",
+        "Recommends signature verification, replay protection, and rate/size limits"
+      ]
+    }
+  ]
+}
