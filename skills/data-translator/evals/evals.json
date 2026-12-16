@@ -1,0 +1,16 @@
+{
+  "skill": "data-translator",
+  "version": "0.1.0",
+  "cases": [
+    {
+      "id": "orders-dfd-sql-01",
+      "tags": ["data-translation", "dfd", "sql"],
+      "input": "Translate an e-commerce order flow (customers place orders containing multiple products with quantities and unit prices) into a Mermaid DFD and PostgreSQL DDL.",
+      "expected_assertions": [
+        "Includes a Mermaid diagram showing order data flow",
+        "Defines normalized tables for customers, orders, products, and order items",
+        "Uses valid PostgreSQL types and foreign keys"
+      ]
+    }
+  ]
+}
