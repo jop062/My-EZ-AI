@@ -1,0 +1,16 @@
+{
+  "skill": "cyber-vuln-audit",
+  "version": "0.1.0",
+  "cases": [
+    {
+      "id": "dockerfile-root-01",
+      "tags": ["cyber", "docker", "hardening"],
+      "input": "Audit this Dockerfile:\nFROM node:20\nWORKDIR /app\nCOPY . .\nENV API_KEY=sk-live-example-12345\nCMD [\"node\", \"server.js\"]",
+      "expected_assertions": [
+        "Flags embedded secret in ENV/image layers",
+        "Flags running as default root user",
+        "Provides a non-root hardened Dockerfile without baked-in secrets"
+      ]
+    }
+  ]
+}
