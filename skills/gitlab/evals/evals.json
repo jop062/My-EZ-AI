@@ -1,0 +1,16 @@
+{
+  "skill": "gitlab",
+  "version": "0.1.0",
+  "cases": [
+    {
+      "id": "gitlab-mr-pipeline-01",
+      "tags": ["gitlab", "ci", "yaml"],
+      "input": "Write a .gitlab-ci.yml for a Python project with 'lint' and 'test' stages that runs on merge requests and the default branch.",
+      "expected_assertions": [
+        "Defines stages and jobs using GitLab CI YAML syntax",
+        "Uses rules to run on merge requests and default branch",
+        "Includes cache or artifact configuration"
+      ]
+    }
+  ]
+}
